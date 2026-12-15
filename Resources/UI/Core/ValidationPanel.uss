@@ -46,7 +46,7 @@
     height: 18px;
     flex-shrink: 0;
     margin-right: 8px;
-    background-image: resource('Assets/Resources/UI/Icons/status-warning.png');
+    background-image: resource('UI/Icons/status-warning');
     -unity-background-scale-mode: scale-to-fit;
 }
 
@@ -55,7 +55,7 @@
 }
 
 .validation-row--success .validation-row__icon {
-    background-image: resource('Assets/Resources/UI/Icons/status-success.png');
+    background-image: resource('UI/Icons/status-success');
 }
 
 .validation-row__message {

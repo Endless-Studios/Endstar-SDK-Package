@@ -63,6 +63,9 @@ MonoBehaviour:
   - enabled: 1
     converterName: Endless.Shared.Serialization.EndlessVector3IntJsonConverter
     settings: []
+  - enabled: 1
+    converterName: Endless.Shared.Serialization.LocalizedStringJsonConverter
+    settings: []
   - enabled: 0
     converterName: Unity.Services.Economy.Internal.Http.JsonObjectCollectionConverter
     settings: []
