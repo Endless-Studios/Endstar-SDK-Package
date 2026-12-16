@@ -158,17 +158,6 @@
     color: var(--pure-white);
 }
 
-.slider-container {
-    flex-direction: row;
-    align-items: center;
-}
-
-.slider-value {
-    min-width: 50px;
-    -unity-text-align: middle-left;
-    margin-left: 8px;
-}
-
 /* Info Boxes */
 .info-box {
     background-color: var(--space-grey-20);

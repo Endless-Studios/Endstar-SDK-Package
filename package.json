@@ -1,17 +1,18 @@
 {
   "name": "com.endless-studios.endstar-sdk",
-  "version": "1.0.29",
+  "version": "2.0.0",
   "displayName": "Endstar SDK",
   "description": "This package contains all necessary contents to generate and upload content to the Endstar platform!",
-  "unity": "2022.3",
-  "unityRelease": "62f2",
-  "documentationUrl": "",
+  "unity": "6000.3",
+  "unityRelease": "28f1",
+  "documentationUrl": "https://endstar.wiki.gg/wiki/Endstar_SDK",
   "changelogUrl": "",
   "licensesUrl": "",
   "dependencies": {
-    "com.unity.netcode.gameobjects": "1.0.2",
-    "com.unity.nuget.newtonsoft-json": "3.2.1",
-    "com.unity.render-pipelines.universal": "14.0.8"
+    "com.unity.editorcoroutines": "1.1.0",
+    "com.unity.netcode.gameobjects": "2.13.3",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.render-pipelines.universal": "17.3.0"
   },
   "keywords": [],
   "author": {

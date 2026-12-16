@@ -97,9 +97,7 @@
                     <ui:Label text="Now you can generate claimed cells based on your prop&apos;s geometry." class="paragraph" />
                     <ui:VisualElement class="control-section">
                         <ui:Label text="Detail Level" class="control-label" />
-                        <ui:VisualElement name="VisualElement" class="slider-container" style="flex-direction: row; padding-right: 10px; padding-left: 10px;">
-                            <ui:Slider low-value="0" high-value="0.45" name="generation-detail-slider" inverted="true" show-input-field="true" />
-                        </ui:VisualElement>
+                        <ui:Slider low-value="0" high-value="0.45" name="generation-detail-slider" inverted="true" show-input-field="true" style="margin-left: 10px; margin-right: 10px;" />
                         <ui:VisualElement style="flex-grow: 1; flex-direction: row; justify-content: space-between;">
                             <ui:Label text="Claims less space" class="control-help-text" />
                             <ui:Label text="Claims more space" class="control-help-text" />

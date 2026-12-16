@@ -77,12 +77,12 @@
 }
 
 .success-icon {
-    background-image: resource('Assets/Resources/UI/Icons/status-success.png');
+    background-image: resource('UI/Icons/status-success');
     -unity-background-image-tint-color: var(--cornflower);
 }
 
 .warning-icon {
-    background-image: resource('Assets/Resources/UI/Icons/status-warning.png');
+    background-image: resource('UI/Icons/status-warning');
     -unity-background-image-tint-color: var(--endless-orange);
 }
 

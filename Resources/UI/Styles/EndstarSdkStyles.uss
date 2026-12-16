@@ -823,7 +823,9 @@
     border-width: 1px;
     border-radius: 4px;
     padding: 0 32px 0 32px;
+    width: 220px;
     min-width: 100px;
+    flex-shrink: 1;
     color: var(--pure-white);
 }
 
